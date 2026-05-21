@@ -1,0 +1,612 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vortex Fitness — Centro de Alto Rendimiento en Combate</title>
+
+    <!-- Fuentes autohospedadas (sin tracking de Google) -->
+    <link rel="stylesheet" href="css/fonts.css">
+
+    <!-- Swiper (carrusel de testimonios) -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"
+            integrity="sha384-gAPqlBuTCdtVcYt9ocMOYWrnBZ4XSL6q+4eXqwNycOr4iFczhNKtnYhF3NEXJM51"
+            crossorigin="anonymous">
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+<!-- ══════════════════════════════════════════════════════════════════════ -->
+<!-- NAV                                                                     -->
+<!-- ══════════════════════════════════════════════════════════════════════ -->
+<nav id="navbar" aria-label="Navegación principal">
+    <div class="container nav-inner">
+        <a href="#" class="logo" aria-label="Vortex Fitness inicio">VORTEX<span>.</span></a>
+
+        <ul class="nav-links">
+            <li><a href="#servicios">Servicios</a></li>
+            <li><a href="#galeria">Galería</a></li>
+            <li><a href="#planes">Planes</a></li>
+            <li><a href="#testimonios">Testimonios</a></li>
+        </ul>
+
+        <a href="#planes" class="neon-btn nav-cta" aria-label="Empieza gratis">
+        Empieza Gratis
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+        </a>
+
+        <button type="button" class="hamburger" aria-label="Abrir menú" aria-expanded="false" id="hamburger">
+        <span></span><span></span><span></span>
+        </button>
+    </div>
+</nav>
+
+<!-- ══════════════════════════════════════════════════════════════════════ -->
+<!-- HERO                                                                    -->
+<!-- ══════════════════════════════════════════════════════════════════════ -->
+<section id="hero" aria-label="Sección principal">
+    <div class="hero-bg" role="img" aria-label="Atleta entrenando en gimnasio de élite"></div>
+    <div class="hero-grid" aria-hidden="true"></div>
+
+    <div class="container">
+        <div class="hero-content">
+        <p class="hero-eyebrow" aria-label="Categoría: Centro de Alto Rendimiento">Centro de Alto Rendimiento</p>
+
+        <!-- H1 semántico con saltos tipográficos para escala visual -->
+        <h1 class="hero-title">
+            DOMINA<br>
+            TU <span class="accent">COMBATE</span>
+        </h1>
+
+        <p class="hero-sub">
+            No es solo un gimnasio. Es el sistema que forja
+            combatientes de élite. Muay Thai, MMA, Kickboxing
+            y Boxeo bajo la dirección de instructores certificados.
+        </p>
+
+        <div class="hero-actions">
+            <a href="#planes" class="neon-btn">
+            Únete Ahora
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+            </a>
+            <a href="#galeria" class="ghost-btn">Ver Instalaciones</a>
+        </div>
+        </div>
+    </div>
+
+    <!-- Stats bar — prueba social instantánea al llegar al sitio -->
+    <div class="hero-stats" aria-label="Estadísticas del gimnasio">
+        <div class="stat-block">
+        <div class="num">2.4K+</div>
+        <div class="desc">Miembros Activos</div>
+        </div>
+        <div class="stat-block">
+        <div class="num">48</div>
+        <div class="desc">Coaches Élite</div>
+        </div>
+        <div class="stat-block">
+        <div class="num">98%</div>
+        <div class="desc">Satisfacción</div>
+        </div>
+    </div>
+</section>
+
+<!-- ══════════════════════════════════════════════════════════════════════ -->
+<!-- BRAND STRIP — MARQUEE DE LOGOS/KEYWORDS                                -->
+<!-- ══════════════════════════════════════════════════════════════════════ -->
+<div class="brand-strip" aria-hidden="true">
+    <div class="strip-inner" id="marquee">
+        <!-- Se duplica vía JS para loop perfecto -->
+        <span class="strip-item">MUAY THAI <span class="dot">✦</span></span>
+        <span class="strip-item">MMA <span class="dot">✦</span></span>
+        <span class="strip-item">KICKBOXING <span class="dot">✦</span></span>
+        <span class="strip-item">BOXEO ÉLITE <span class="dot">✦</span></span>
+        <span class="strip-item">MUAY THAI <span class="dot">✦</span></span>
+        <span class="strip-item">MMA <span class="dot">✦</span></span>
+        <span class="strip-item">KICKBOXING <span class="dot">✦</span></span>
+        <span class="strip-item">BOXEO ÉLITE <span class="dot">✦</span></span>
+    </div>
+</div>
+
+<!-- ══════════════════════════════════════════════════════════════════════ -->
+<!-- SERVICIOS                                                               -->
+<!-- ══════════════════════════════════════════════════════════════════════ -->
+<section id="servicios" aria-labelledby="servicios-heading">
+    <div class="container">
+        <div class="section-header">
+        <div>
+            <span class="label-tag">Lo que ofrecemos</span>
+            <h2 class="section-title reveal" id="servicios-heading">
+            NUESTROS<br><span>PROGRAMAS</span>
+            </h2>
+        </div>
+        <p class="reveal reveal-delay-1 section-intro">
+            Cada disciplina tiene un objetivo: enfrentarte a un adversario en un entorno seguro, con reglas que garantizan tu integridad física y maximizan tu desarrollo técnico.
+        </p>
+    </div>
+
+    <div class="services-grid">
+        <!-- Disciplinas de Combate -->
+        <article class="service-card reveal reveal-delay-1" tabindex="0" aria-label="Servicio: Disciplinas de Combate">
+            <img
+            src="assets/img/servicios/musculacion.jpg"
+            alt="Practicante de artes marciales en sesión de entrenamiento de combate"
+            class="service-img"
+            loading="lazy">
+            <div class="service-inner">
+            <div class="service-overlay" aria-hidden="true"></div>
+            <h3 class="service-name">DISCIPLINAS DE COMBATE</h3>
+            <p class="service-desc">
+                Boxeo, Muay Thai, Kickboxing y MMA. Cuatro sistemas
+                de combate con instructores certificados y ring oficial.
+            </p>
+            <span class="service-cta" aria-hidden="true">
+                Ver programa
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+            </span>
+            </div>
+        </article>
+
+        <!-- Instalaciones -->
+        <article class="service-card reveal reveal-delay-2" tabindex="0" aria-label="Servicio: Instalaciones de Élite">
+            <img
+            src="assets/img/servicios/boxeo.jpg"
+            alt="Ring de boxeo y Muay Thai en instalación profesional de alto rendimiento"
+            class="service-img"
+            loading="lazy">
+            <div class="service-inner">
+            <div class="service-overlay" aria-hidden="true"></div>
+            <h3 class="service-name">INSTALACIONES ÉLITE</h3>
+            <p class="service-desc">
+                Rings, tatami, octágono, zona de sacos y área de
+                acondicionamiento físico con espejos y cuerda.
+            </p>
+            <span class="service-cta" aria-hidden="true">
+                Ver instalaciones
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+            </span>
+            </div>
+        </article>
+
+        <!-- Salud y Recuperación -->
+        <article class="service-card reveal reveal-delay-3" tabindex="0" aria-label="Servicio: Salud y Recuperación">
+            <img
+            src="assets/img/servicios/wellness.jpg"
+            alt="Área de recuperación con sauna, hidromasaje y zona de masajes"
+            class="service-img"
+            loading="lazy">
+            <div class="service-inner">
+            <div class="service-overlay" aria-hidden="true"></div>
+            <h3 class="service-name">SALUD & RECUPERACIÓN</h3>
+            <p class="service-desc">
+                Sauna, hidromasaje, área de masajes, consultorio
+                médico y nutrición para el control de tu régimen.
+            </p>
+            <span class="service-cta" aria-hidden="true">
+                Ver servicios
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+            </span>
+            </div>
+        </article>
+        </div>
+    </div>
+</section>
+
+<!-- ══════════════════════════════════════════════════════════════════════ -->
+<!-- GALERÍA MASONRY                                                         -->
+<!-- ══════════════════════════════════════════════════════════════════════ -->
+<section id="galeria" aria-labelledby="galeria-heading">
+    <div class="container">
+        <div class="section-center-header">
+        <span class="label-tag">Instalaciones</span>
+        <h2 class="section-title reveal" id="galeria-heading">
+            NUESTRO <span>ESPACIO</span>
+        </h2>
+    </div>
+
+    <div class="masonry-grid" role="list" aria-label="Galería de instalaciones">
+        <!-- Las alturas variables crean el efecto masonry natural -->
+        <div class="masonry-item reveal" role="listitem">
+            <img src="assets/img/galeria/clase-1.jpg"
+            alt="Clase de entrenamiento de combate con instructor certificado" loading="lazy">
+            <div class="img-overlay" aria-hidden="true">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/>
+                <path d="M11 8v6M8 11h6"/>
+            </svg>
+            </div>
+        </div>
+
+        <div class="masonry-item reveal reveal-delay-1" role="listitem">
+            <img src="assets/img/galeria/spinning.jpg"
+            alt="Sala de spinning y cardio con equipamiento de alto rendimiento" loading="lazy">
+            <div class="img-overlay" aria-hidden="true">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35M11 8v6M8 11h6"/>
+            </svg>
+            </div>
+        </div>
+
+        <div class="masonry-item reveal reveal-delay-2" role="listitem">
+            <img src="assets/img/galeria/mma.jpg"
+            alt="Tatami de MMA para disciplinas de suelo y grappling" loading="lazy">
+            <div class="img-overlay" aria-hidden="true">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35M11 8v6M8 11h6"/>
+            </svg>
+            </div>
+        </div>
+
+        <div class="masonry-item reveal reveal-delay-1" role="listitem">
+            <img src="assets/img/galeria/muay-thai.jpg"
+            alt="Entrenamiento de Muay Thai con sacos y zona técnica" loading="lazy">
+            <div class="img-overlay" aria-hidden="true">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35M11 8v6M8 11h6"/>
+            </svg>
+            </div>
+        </div>
+
+        <div class="masonry-item reveal reveal-delay-2" role="listitem">
+            <img src="assets/img/galeria/interior.jpg"
+            alt="Interior de las instalaciones de alto rendimiento" loading="lazy">
+            <div class="img-overlay" aria-hidden="true">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35M11 8v6M8 11h6"/>
+            </svg>
+            </div>
+        </div>
+
+        <div class="masonry-item reveal reveal-delay-3" role="listitem">
+            <img src="assets/img/galeria/rings.jpg"
+            alt="Rings de boxeo y Muay Thai con iluminación profesional" loading="lazy">
+            <div class="img-overlay" aria-hidden="true">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35M11 8v6M8 11h6"/>
+            </svg>
+            </div>
+        </div>
+        </div>
+    </div>
+</section>
+
+<!-- ══════════════════════════════════════════════════════════════════════ -->
+<!-- PLANES DE MEMBRESÍA                                                    -->
+<!-- ══════════════════════════════════════════════════════════════════════ -->
+<section id="planes" aria-labelledby="planes-heading">
+    <div class="container">
+        <div class="section-center-header">
+            <span class="label-tag">Membresías</span>
+            <h2 class="section-title reveal" id="planes-heading">
+                ELIGE TU <span>NIVEL</span>
+            </h2>
+            <p class="reveal reveal-delay-1 section-subtitle">
+                Sin permanencia. Cancela cuando quieras.
+            </p>
+        </div>
+
+    <div class="pricing-grid">
+
+    <!-- BASIC -->
+    <div class="price-card reveal reveal-delay-1" role="article" aria-label="Plan Basic">
+        <div>
+            <p class="plan-name">BASIC</p>
+            <p class="plan-tagline">Para quienes empiezan</p>
+            </div>
+            <div class="plan-price">
+            <span class="currency">€</span>
+            <span class="amount">39</span>
+            <span class="period">/ mes</span>
+            </div>
+            <ul class="plan-features" aria-label="Características del plan Basic">
+            <li>
+                <span class="check"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg></span>
+                Acceso sala principal 8h–22h
+            </li>
+            <li>
+                <span class="check"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg></span>
+                2 clases de combate / semana
+            </li>
+            <li>
+                <span class="check"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg></span>
+                Zona de sacos libre
+            </li>
+            <li class="disabled">
+                <span class="check"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" aria-hidden="true"><path d="M18 6L6 18M6 6l12 12"/></svg></span>
+                Zona sauna e hidromasaje
+            </li>
+            <li class="disabled">
+                <span class="check"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" aria-hidden="true"><path d="M18 6L6 18M6 6l12 12"/></svg></span>
+                Instructor personal
+            </li>
+            <li class="disabled">
+                <span class="check"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" aria-hidden="true"><path d="M18 6L6 18M6 6l12 12"/></svg></span>
+                Consultoría nutricional
+            </li>
+        </ul>
+        <a href="#" class="ghost-btn btn-block">Comenzar Basic</a>
+    </div>
+
+    <!-- ELITE — DESTACADO (Plan más popular = mayor conversión) -->
+    <div class="price-card featured reveal reveal-delay-2" role="article" aria-label="Plan Elite — más popular">
+            <div class="popular-badge" aria-label="El más popular">MÁS POPULAR</div>
+            <div>
+            <p class="plan-name plan-name--accent">ELITE</p>
+            <p class="plan-tagline">El equilibrio perfecto</p>
+            </div>
+            <div class="plan-price featured-price">
+            <span class="currency">€</span>
+            <span class="amount">79</span>
+            <span class="period">/ mes</span>
+            </div>
+            <ul class="plan-features" aria-label="Características del plan Elite">
+            <li>
+                <span class="check"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg></span>
+                Acceso 24h, 7 días
+            </li>
+            <li>
+                <span class="check"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg></span>
+                Clases de combate ilimitadas
+            </li>
+            <li>
+                <span class="check"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg></span>
+                Sauna e hidromasaje incluidos
+            </li>
+            <li>
+                <span class="check"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg></span>
+                Vestidores con locker y regadera
+            </li>
+            <li>
+                <span class="check"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg></span>
+                2 sesiones instructor / mes
+            </li>
+            <li class="disabled">
+                <span class="check"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" aria-hidden="true"><path d="M18 6L6 18M6 6l12 12"/></svg></span>
+                Instructor personal dedicado
+            </li>
+        </ul>
+        <a href="#" class="neon-btn btn-block">Empezar Elite</a>
+    </div>
+
+    <!-- BEAST -->
+    <div class="price-card reveal reveal-delay-3" role="article" aria-label="Plan Beast">
+        <div>
+            <p class="plan-name">BEAST</p>
+            <p class="plan-tagline">Sin compromisos, solo resultados</p>
+            </div>
+            <div class="plan-price">
+            <span class="currency">€</span>
+            <span class="amount">149</span>
+            <span class="period">/ mes</span>
+            </div>
+            <ul class="plan-features" aria-label="Características del plan Beast">
+            <li>
+                <span class="check"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg></span>
+                Todo lo de Elite
+            </li>
+            <li>
+                <span class="check"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg></span>
+                Instructor personal dedicado
+            </li>
+            <li>
+                <span class="check"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg></span>
+                Plan nutricional + control de régimen
+            </li>
+            <li>
+                <span class="check"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg></span>
+                Consultorio médico y primeros auxilios
+            </li>
+            <li>
+                <span class="check"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg></span>
+                Acceso prioritario a eventos y combates
+            </li>
+            <li>
+                <span class="check"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg></span>
+                Área de masajes post-entrenamiento
+            </li>
+            </ul>
+            <a href="#" class="ghost-btn btn-block">Ir a Beast Mode</a>
+        </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- ══════════════════════════════════════════════════════════════════════ -->
+<!-- TESTIMONIOS — CARRUSEL                                                  -->
+<!-- ══════════════════════════════════════════════════════════════════════ -->
+<section id="testimonios" aria-labelledby="testimonios-heading">
+    <div class="container">
+        <div class="section-center-header">
+        <span class="label-tag">Comunidad</span>
+        <h2 class="section-title reveal" id="testimonios-heading">
+            LO QUE DICEN <span>NUESTROS ATLETAS</span>
+        </h2>
+    </div>
+
+    <!-- Swiper — carrusel accesible con ARIA -->
+    <div class="swiper reveal" aria-label="Carrusel de testimonios">
+        <div class="swiper-wrapper">
+
+            <div class="swiper-slide">
+            <div class="testi-card">
+                <div class="stars" aria-label="5 estrellas">★★★★★</div>
+                <div class="testi-quote" aria-hidden="true">"</div>
+                <p class="testi-text">
+                Empecé con cero experiencia en combate. En 8 meses ya compito en Muay Thai amateur.
+                El trabajo en el clinch y la guardia erguida que enseñan aquí es de nivel profesional real.
+                </p>
+                <div class="testi-footer">
+                <img src="assets/img/testimonios/marcos.jpg" alt="Foto de Marcos Delgado" class="testi-avatar" loading="lazy">
+                <div>
+                    <p class="testi-name">Marcos Delgado</p>
+                    <p class="testi-role">Miembro Elite · 8 meses</p>
+                </div>
+                </div>
+            </div>
+            </div>
+
+            <div class="swiper-slide">
+            <div class="testi-card">
+                <div class="stars" aria-label="5 estrellas">★★★★★</div>
+                <div class="testi-quote" aria-hidden="true">"</div>
+                <p class="testi-text">
+                El sauna y el hidromasaje post-entrenamiento valen el precio del plan Beast.
+                El MMA me ha dado una versatilidad que nunca pensé posible. Aquí entrenan cuerpo y mente.
+                </p>
+                <div class="testi-footer">
+                <img src="assets/img/testimonios/andrea.jpg" alt="Foto de Andrea Soler" class="testi-avatar" loading="lazy">
+                <div>
+                    <p class="testi-name">Andrea Soler</p>
+                    <p class="testi-role">Miembro Beast · 14 meses</p>
+                </div>
+                </div>
+            </div>
+            </div>
+
+            <div class="swiper-slide">
+            <div class="testi-card">
+                <div class="stars" aria-label="5 estrellas">★★★★★</div>
+                <div class="testi-quote" aria-hidden="true">"</div>
+                <p class="testi-text">
+                Venía de otro gimnasio genérico. La diferencia es abismal. El Kickboxing K1 aquí
+                te enseña combinaciones reales de puños y patadas, no un aeróbic disfrazado.
+                </p>
+                <div class="testi-footer">
+                <img src="assets/img/testimonios/daniel.jpg" alt="Foto de Daniel Ruiz" class="testi-avatar" loading="lazy">
+                <div>
+                    <p class="testi-name">Daniel Ruiz</p>
+                    <p class="testi-role">Miembro Elite · 5 meses</p>
+                </div>
+                </div>
+            </div>
+            </div>
+
+            <div class="swiper-slide">
+            <div class="testi-card">
+                <div class="stars" aria-label="5 estrellas">★★★★★</div>
+                <div class="testi-quote" aria-hidden="true">"</div>
+                <p class="testi-text">
+                La consultoría nutricional cambió mi rendimiento por completo. El ring de boxeo
+                y el tatami son de nivel competición. Llevo un año y sigo aprendiendo cada semana.
+                </p>
+                <div class="testi-footer">
+                <img src="assets/img/testimonios/laura.jpg" alt="Foto de Laura Méndez" class="testi-avatar" loading="lazy">
+                <div>
+                    <p class="testi-name">Laura Méndez</p>
+                    <p class="testi-role">Miembro Beast · 11 meses</p>
+                </div>
+                </div>
+            </div>
+            </div>
+
+        </div>
+        <div class="swiper-pagination" aria-label="Paginación del carrusel"></div>
+        </div>
+    </div>
+</section>
+
+<!-- ══════════════════════════════════════════════════════════════════════ -->
+<!-- CTA FINAL                                                              -->
+<!-- ══════════════════════════════════════════════════════════════════════ -->
+<section id="cta-final" aria-labelledby="cta-heading">
+    <div class="container">
+        <span class="label-tag reveal">Primera semana gratis</span>
+        <h2 class="cta-title reveal reveal-delay-1" id="cta-heading">
+        TU <span>COMBATE</span><br>EMPIEZA<br>HOY
+        </h2>
+        <p class="cta-sub reveal reveal-delay-2">
+        Sin excusas. Sin permanencia. 7 días de prueba gratuita
+        para que compruebes el nivel de nuestros instructores y nuestras instalaciones.
+        </p>
+        <div class="reveal reveal-delay-3">
+        <a href="#planes" class="neon-btn neon-btn--lg">
+            Activar Prueba Gratuita
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+        </a>
+        </div>
+    </div>
+</section>
+
+<!-- ══════════════════════════════════════════════════════════════════════ -->
+<!-- FOOTER                                                                  -->
+<!-- ══════════════════════════════════════════════════════════════════════ -->
+<footer aria-label="Pie de página">
+    <div class="container">
+        <div class="footer-inner">
+
+        <div class="footer-brand">
+            <div class="logo logo--lg">VORTEX<span class="accent">.</span></div>
+            <p>Centro de alto rendimiento especializado en artes marciales y combate. Muay Thai, MMA, Kickboxing y Boxeo con instalaciones profesionales y soporte médico integral.</p>
+        </div>
+
+        <div class="footer-col">
+            <h4>Disciplinas</h4>
+            <ul>
+            <li><a href="#">Muay Thai</a></li>
+            <li><a href="#">MMA</a></li>
+            <li><a href="#">Kickboxing K1</a></li>
+            <li><a href="#">Boxeo Élite</a></li>
+            <li><a href="#">Salud &amp; Recuperación</a></li>
+            </ul>
+        </div>
+
+        <div class="footer-col">
+            <h4>Club</h4>
+            <ul>
+            <li><a href="#">Sobre Vortex</a></li>
+            <li><a href="#">Nuestros Coaches</a></li>
+            <li><a href="#">Instalaciones</a></li>
+            <li><a href="#">Blog de Rendimiento</a></li>
+            <li><a href="#">Eventos</a></li>
+            </ul>
+        </div>
+
+        <div class="footer-col">
+            <h4>Contacto</h4>
+            <ul>
+            <li><a href="#">📍 Av. del Deporte 12, Madrid</a></li>
+            <li><a href="tel:+34910000000">📞 +34 910 000 000</a></li>
+            <li><a href="mailto:hola@vortexfitness.es">✉️ hola@vortexfitness.es</a></li>
+            <li><a href="#">Horario: 05:30–24:00</a></li>
+            </ul>
+        </div>
+
+        </div>
+
+        <div class="footer-bottom">
+        <p>© 2025 Vortex Fitness. Todos los derechos reservados.</p>
+        <div class="social-row" aria-label="Redes sociales">
+            <!-- Instagram -->
+            <a href="#" class="social-icon" aria-label="Instagram">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                <rect x="2" y="2" width="20" height="20" rx="5" ry="5"/>
+                <circle cx="12" cy="12" r="4"/>
+                <circle cx="17.5" cy="6.5" r=".5" fill="currentColor"/>
+            </svg>
+            </a>
+            <!-- TikTok -->
+            <a href="#" class="social-icon" aria-label="TikTok">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                <path d="M9 12a4 4 0 1 0 4 4V4a5 5 0 0 0 5 5"/>
+            </svg>
+            </a>
+            <!-- YouTube -->
+            <a href="#" class="social-icon" aria-label="YouTube">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                <path d="M22.54 6.42a2.78 2.78 0 0 0-1.95-1.96C18.88 4 12 4 12 4s-6.88 0-8.59.46A2.78 2.78 0 0 0 1.46 6.42 29 29 0 0 0 1 12a29 29 0 0 0 .46 5.58 2.78 2.78 0 0 0 1.95 1.96C5.12 20 12 20 12 20s6.88 0 8.59-.46a2.78 2.78 0 0 0 1.95-1.96A29 29 0 0 0 23 12a29 29 0 0 0-.46-5.58z"/>
+                <polygon points="9.75 15.02 15.5 12 9.75 8.98 9.75 15.02" fill="currentColor" stroke="none"/>
+            </svg>
+            </a>
+        </div>
+        </div>
+    </div>
+</footer>
+
+    <!-- Swiper JS -->
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"
+            integrity="sha384-2UI1PfnXFjVMQ7/ZDEF70CR943oH3v6uZrFQGGqJYlvhh4g6z6uVktxYbOlAczav"
+            crossorigin="anonymous"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>
